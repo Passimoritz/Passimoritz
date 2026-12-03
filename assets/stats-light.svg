@@ -39,9 +39,9 @@
 <g class="f t" style="animation-delay:0.60s"><rect x="980" y="66" width="172" height="100" rx="12" class="tile"/><rect x="980" y="66" width="172" height="3" rx="1.5" fill="url(#acc)"/><text x="996" y="118" class="big">80</text><text x="996" y="146" class="lbl">REPOS</text></g>
 <text x="40" y="222" class="t h f" style="animation-delay:.6s">Streak</text>
 <circle cx="150" cy="312" r="62" fill="none" stroke-width="10" style="stroke:var(--track)"/>
-<circle cx="150" cy="312" r="62" fill="none" stroke="url(#acc)" stroke-width="10" stroke-linecap="round" stroke-dasharray="389.6 389.6" stroke-dashoffset="344.6" transform="rotate(-90 150 312)" class="ring" style="--c:389.6"/>
+<circle cx="150" cy="312" r="62" fill="none" stroke="url(#acc)" stroke-width="10" stroke-linecap="round" stroke-dasharray="389.6 389.6" stroke-dashoffset="389.6" transform="rotate(-90 150 312)" class="ring" style="--c:389.6"/>
 <style>@keyframes ring{from{stroke-dashoffset:389.6}}</style>
-<text x="150" y="325" text-anchor="middle" class="t big f" style="animation-delay:.8s">3</text>
+<text x="150" y="325" text-anchor="middle" class="t big f" style="animation-delay:.8s">0</text>
 <text x="150" y="410" text-anchor="middle" class="t lbl f" style="animation-delay:.9s">CURRENT STREAK (DAYS)</text>
 <text x="150" y="430" text-anchor="middle" class="t lbl f" style="animation-delay:1s">LONGEST: 26</text>
 <text x="330" y="222" class="t h f" style="animation-delay:.7s">Top languages</text>
@@ -261,6 +261,7 @@
 <rect x="1145" y="257" width="14" height="14" rx="3" class="c l1" style="animation-delay:1.80s"><title>2026-11-30: 51</title></rect>
 <rect x="1145" y="274" width="14" height="14" rx="3" class="c l1" style="animation-delay:1.82s"><title>2026-12-01: 1</title></rect>
 <rect x="1145" y="291" width="14" height="14" rx="3" class="c l0" style="animation-delay:1.84s"><title>2026-12-02: 0</title></rect>
+<rect x="1145" y="308" width="14" height="14" rx="3" class="c l0" style="animation-delay:1.86s"><title>2026-12-03: 0</title></rect>
 <g class="f" style="animation-delay:1.9s">
 <text x="720" y="392" class="t lbl">LESS</text>
 <rect x="758" y="381" width="14" height="14" rx="3" class="l0"/>
@@ -277,6 +278,6 @@
 <circle cx="1160.0" cy="582.9" r="4" style="fill:var(--accent)" class="live"/>
 <circle cx="1160.0" cy="582.9" r="4" style="fill:var(--accent)"/>
 <circle cx="514" cy="606" r="3" fill="#1f9a8b" class="live"/>
-<text x="600" y="610" text-anchor="middle" class="t lbl" style="font-size:11px">updated 2026-12-02 via GitHub Actions</text>
+<text x="600" y="610" text-anchor="middle" class="t lbl" style="font-size:11px">updated 2026-12-03 via GitHub Actions</text>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="619" rx="14" fill="none" style="stroke:var(--line)" stroke-width="2.5"/></svg>
