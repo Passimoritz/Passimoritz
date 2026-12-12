@@ -79,7 +79,7 @@ I work where <b>IT management, project leadership and sales</b> meet – steerin
 
 <p align="center">
 <a href="https://github.com/Passimoritz/spicetify-mirage#-install"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mirage-get-dark.svg"/><img src="assets/mirage-get-light.svg" alt="Get Mirage from the Spicetify Marketplace" width="320" height="80"/></picture></a>&nbsp;&nbsp;<a href="https://github.com/Passimoritz/spicetify-mirage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mirage-src-dark.svg"/><img src="assets/mirage-src-light.svg" alt="Mirage source code and install guide" width="320" height="80"/></picture></a>
-<br/><sub>v1.36.3 · December 10, 2026 · 16 ★ · Schemes: <b>Mirage</b> · <b>Obsidian</b> · <b>Sakura</b> · <b>Abyss</b> · <b>Ember</b> · <a href="https://github.com/Passimoritz/spicetify-mirage#-mirage-overlay">Mirage Overlay</a> · <a href="https://github.com/Passimoritz/spicetify-mirage/releases">All releases</a></sub>
+<br/><sub>v1.36.4 · December 11, 2026 · 16 ★ · Schemes: <b>Mirage</b> · <b>Obsidian</b> · <b>Sakura</b> · <b>Abyss</b> · <b>Ember</b> · <a href="https://github.com/Passimoritz/spicetify-mirage#-mirage-overlay">Mirage Overlay</a> · <a href="https://github.com/Passimoritz/spicetify-mirage/releases">All releases</a></sub>
 </p>
 <!--MIRAGE:END-->
 
