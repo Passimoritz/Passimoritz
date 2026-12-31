@@ -109,7 +109,7 @@ I work where <b>IT management, project leadership and sales</b> meet – steerin
 <!--ACTIVITY:START-->
 <a href="https://github.com/Passimoritz?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"/><img src="assets/activity-light.svg" alt="Recent public activity on GitHub" width="100%"/></picture></a>
 
-<p align="center"><sub><a href="https://github.com/Passimoritz/hostwerk-ext-mail-server">hostwerk-ext-mail-server</a> · <a href="https://github.com/Passimoritz/spicetify-mirage">spicetify-mirage</a> · <a href="https://github.com/Passimoritz/hostwerk-ext-vms">hostwerk-ext-vms</a></sub></p>
+<p align="center"><sub><a href="https://github.com/Passimoritz/hostwerk-ext-mail-server">hostwerk-ext-mail-server</a> · <a href="https://github.com/Passimoritz/spicetify-mirage">spicetify-mirage</a></sub></p>
 <!--ACTIVITY:END-->
 
 <details>
